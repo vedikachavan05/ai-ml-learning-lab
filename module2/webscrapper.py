@@ -55,6 +55,6 @@ print(data[0])
 print(len(data[0]))
 # Convert the data into a pandas DataFrame for easier manipulation
 #df = pd.DataFrame(data, columns=['Column1', 'Column2', 'Column3'])  # Replace with actual column names
-df = pd.DataFrame(data[1:], columns=data[0])#Vedika:teh table contains 9 columns
+df = pd.DataFrame(data[1:], columns=data[0])#Vedika:the table contains 9 columns
 # Display the scraped data
 print(df)
